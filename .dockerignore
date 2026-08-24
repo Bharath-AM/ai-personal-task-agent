@@ -1,0 +1,18 @@
+# Secrets and credentials must never enter the build context.
+.env
+credentials/
+token.json
+**/token.json
+
+# Development artifacts.
+.git/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+tests/
+conftest.py
+Dockerfile
+.dockerignore
+README.md

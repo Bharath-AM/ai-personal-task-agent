@@ -1,0 +1,41 @@
+[project]
+name = "ai-personal-task-agent"
+version = "0.1.0"
+description = "Personal AI assistant that manages Notion tasks and Google Calendar scheduling"
+readme = "README.md"
+authors = [
+    { name = "Bharath AM", email = "bk764958@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.198.0",
+    "google-auth-httplib2>=0.4.1",
+    "google-auth-oauthlib>=1.4.0",
+    "langchain>=1.3.15",
+    "langchain-groq>=1.1.3",
+    "langgraph>=1.2.11",
+    "notion-client>=3.1.0",
+    "python-dotenv>=1.2.3",
+    "streamlit>=1.61.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.ruff.lint]
+ignore = [
+    # Date-only strptime followed by .date(): timezone is irrelevant.
+    "DTZ007",
+    # date.today() as a fallback inside pure helpers / CLI smoke tests;
+    # production paths pass timezone-aware dates explicitly.
+    "DTZ011",
+    # ValueError is a deliberate contract for user-facing validation.
+    "TRY004",
+]
+
+# This is a Streamlit application run from source (uv run streamlit run
+# app.py), not an installable library, so there is intentionally no
+# build-system or console script here.

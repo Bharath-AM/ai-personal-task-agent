@@ -1,0 +1,27 @@
+# --- Secrets & credentials (NEVER commit) --------------------
+.env
+!.env.example
+credentials/
+credentials.json
+token.json
+**/token.json
+
+# --- Python ---------------------------------------------------
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# --- Logs & local state ---------------------------------------
+*.log
+
+# --- OS / editor ----------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
