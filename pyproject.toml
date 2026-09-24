@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Personal AI assistant that manages Notion tasks and Google Calendar scheduling"
 readme = "README.md"
 authors = [
-    { name = "Bharath AM", email = "bk764958@gmail.com" }
+    { name = "Bharath AM", email = "" }
 ]
 requires-python = ">=3.11"
 dependencies = [
